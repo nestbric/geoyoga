@@ -5,16 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GeoYoga – Geometría Sagrada en Movimiento</title>
   <meta name="google-site-verification" content="uAaRz068uB6lSTD3y1qZDGdXtbQSh-nyVMZjyKmc66A" />
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NXESNMWK5C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-NXESNMWK5C');
-</script>
-  <meta name="description" content="GeoYoga: yoga y geometría sagrada en movimiento. Clases grupales, virtuales y terapéuticas, talleres y yoga corporativo con Néstor Briceño Estepa.">
+    <meta name="description" content="GeoYoga: yoga y geometría sagrada en movimiento. Clases grupales, virtuales y terapéuticas, talleres y yoga corporativo con Néstor Briceño Estepa.">
 <link rel="canonical" href="https://nestbric.github.io/geoyoga/">
 
 <meta property="og:type" content="website">
@@ -25,6 +16,21 @@
 <meta property="og:url" content="https://nestbric.github.io/geoyoga/">
 <meta property="og:image" content="https://nestbric.github.io/geoyoga/GeoYoga_Na1.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Néstor Briceño Estepa",
+  "jobTitle": "Instructor de Yoga",
+  "url": "https://nestbric.github.io/geoyoga/",
+  "brand": "GeoYoga",
+  "email": "geoyoga369@gmail.com",
+  "sameAs": [
+    "https://www.instagram.com/geoyoga369/",
+    "https://www.facebook.com/GeoYoga369"
+  ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -208,6 +214,24 @@ footer{background:var(--ink);padding:2.5rem 6vw;display:flex;justify-content:spa
 .footer-links a:hover{color:var(--sage-light)}
 footer p{font-size:.7rem;color:rgba(250,247,242,.3);letter-spacing:.05em}
 
+
+/* SOCIAL */
+.footer-social{display:flex;gap:1rem;align-items:center}
+.footer-social a{color:rgba(250,247,242,.45);display:inline-flex;transition:color .3s}
+.footer-social a:hover{color:var(--sage-light)}
+.contact-link .icon svg{display:block}
+
+
+/* PRIVACIDAD */
+.priv-box{margin:0 0 1.1rem;padding:1rem 1.2rem;border-left:2px solid var(--sage);background:rgba(255,255,255,.6);font-size:.76rem;line-height:1.7;color:rgba(44,48,40,.78)}
+.priv-box strong{color:var(--ink2);font-weight:500}
+.priv-box a,.priv-check a{color:var(--sage)}
+.priv-note{font-size:.72rem;color:var(--muted);margin-top:.4rem;line-height:1.5}
+.priv-check{display:flex;gap:.7rem;align-items:flex-start;font-size:.8rem;line-height:1.6;color:var(--ink2);margin:0 0 1.2rem;text-transform:none;letter-spacing:0;cursor:pointer}
+.priv-check input{width:auto;margin-top:.3rem;accent-color:var(--sage);flex-shrink:0}
+.footer-links button{background:none;border:none;font:inherit;font-size:.72rem;letter-spacing:.08em;color:rgba(250,247,242,.4);cursor:pointer;padding:0;transition:color .3s}
+.footer-links button:hover{color:var(--sage-light)}
+
 /* Poly SVG buttons */
 .poly-btn-icon{width:14px;height:14px;flex-shrink:0}
 
@@ -225,6 +249,7 @@ footer p{font-size:.7rem;color:rgba(250,247,242,.3);letter-spacing:.05em}
 }
 @media(max-width:520px){.servicios-grid{grid-template-columns:1fr}}
 </style>
+<script src="cookies.js" defer></script>
 </head>
 <body class="lang-es" id="body-root">
 
@@ -595,7 +620,21 @@ footer p{font-size:.7rem;color:rgba(250,247,242,.3);letter-spacing:.05em}
       <div class="form-group">
         <label><span data-lang="es">Tu experiencia en yoga y lo que buscas</span><span data-lang="fr" class="il">Ton expérience en yoga et ce que tu cherches</span></label>
         <textarea id="ag-mensaje" placeholder="Nivel, intención, preguntas..."></textarea>
+        <p class="priv-note"><span data-lang="es">Por favor, no incluyas datos de salud (lesiones, diagnósticos, medicación). Los hablaremos en persona si es necesario.</span><span data-lang="fr" class="il">Merci de ne pas indiquer de données de santé (blessures, diagnostics, médicaments). Nous en parlerons de vive voix si nécessaire.</span></p>
       </div>
+
+      <!-- INFORMACIÓN BÁSICA (1.ª capa · art. 13 RGPD / art. 11 LOPDGDD) -->
+      <div class="priv-box">
+        <div data-lang="es">
+          <strong>Información básica sobre protección de datos</strong><br>
+          <strong>Responsable:</strong> Néstor Briceño Estepa · <strong>Finalidad:</strong> gestionar tu solicitud de clase o contacto · <strong>Legitimación:</strong> tu consentimiento y la aplicación de medidas precontractuales a petición tuya · <strong>Destinatarios:</strong> el proveedor que envía el formulario (Web3Forms) como encargado del tratamiento; no se cederán datos a terceros salvo obligación legal · <strong>Derechos:</strong> acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a geoyoga369@gmail.com · <strong>Más información:</strong> <a href="legal.html#privacidad" target="_blank" rel="noopener">Política de Privacidad</a>.
+        </div>
+        <div data-lang="fr" class="il">
+          <strong>Informations de base sur la protection des données</strong><br>
+          <strong>Responsable :</strong> Néstor Briceño Estepa · <strong>Finalité :</strong> gérer ta demande de cours ou de contact · <strong>Base légale :</strong> ton consentement et l'application de mesures précontractuelles à ta demande · <strong>Destinataires :</strong> le prestataire qui transmet le formulaire (Web3Forms), en tant que sous-traitant ; aucune cession à des tiers sauf obligation légale · <strong>Droits :</strong> accès, rectification, suppression, opposition, limitation et portabilité, à geoyoga369@gmail.com · <strong>Plus d'informations :</strong> <a href="legal.html#privacidad" target="_blank" rel="noopener">Politique de confidentialité</a> (en espagnol).
+        </div>
+      </div>
+      <label class="priv-check"><input type="checkbox" id="ag-priv" required><span><span data-lang="es">He leído y acepto la <a href="legal.html#privacidad" target="_blank" rel="noopener">Política de Privacidad</a>.</span><span data-lang="fr" class="il">J'ai lu et j'accepte la <a href="legal.html#privacidad" target="_blank" rel="noopener">Politique de confidentialité</a>.</span></span></label>
       <button type="submit" class="btn-submit">
         <svg class="poly-btn-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
           <polygon points="7,1 13,5 13,9 7,13 1,9 1,5" stroke="currentColor" stroke-width="1" fill="none"/>
@@ -628,6 +667,12 @@ footer p{font-size:.7rem;color:rgba(250,247,242,.3);letter-spacing:.05em}
       <a href="mailto:geoyoga369@gmail.com" class="contact-link">
         <span class="icon">✉</span><span>geoyoga369@gmail.com</span>
       </a>
+      <a href="https://www.instagram.com/geoyoga369/" target="_blank" rel="noopener" class="contact-link">
+        <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></span><span>Instagram · @geoyoga369</span>
+      </a>
+      <a href="https://www.facebook.com/GeoYoga369" target="_blank" rel="noopener" class="contact-link">
+        <span class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></span><span>Facebook · GeoYoga369</span>
+      </a>
       <a href="https://danzaenlaciudad.gov.co/programacion/geoyoga-circulos-agua-y-movimiento-consciente" target="_blank" class="contact-link">
         <span class="icon">◎</span><span>GeoYoga · Danza en la Ciudad</span>
       </a>
@@ -643,6 +688,14 @@ footer p{font-size:.7rem;color:rgba(250,247,242,.3);letter-spacing:.05em}
     <a href="#sobre"><span data-lang="es">Instructor</span><span data-lang="fr" class="il">Instructeur</span></a>
     <a href="#servicios"><span data-lang="es">Servicios</span><span data-lang="fr" class="il">Services</span></a>
     <a href="#agendar"><span data-lang="es">Agendar</span><span data-lang="fr" class="il">Réserver</span></a>
+    <a href="legal.html#aviso-legal"><span data-lang="es">Aviso legal</span><span data-lang="fr" class="il">Mentions légales</span></a>
+    <a href="legal.html#privacidad"><span data-lang="es">Privacidad</span><span data-lang="fr" class="il">Confidentialité</span></a>
+    <a href="legal.html#cookies">Cookies</a>
+    <button type="button" onclick="openCookieSettings()"><span data-lang="es">Configurar cookies</span><span data-lang="fr" class="il">Gérer les cookies</span></button>
+  </div>
+  <div class="footer-social">
+    <a href="https://www.instagram.com/geoyoga369/" target="_blank" rel="noopener" aria-label="Instagram GeoYoga"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+    <a href="https://www.facebook.com/GeoYoga369" target="_blank" rel="noopener" aria-label="Facebook GeoYoga"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
   </div>
   <p>geoyoga369@gmail.com</p>
 </footer>
@@ -665,7 +718,8 @@ document.getElementById('agendaForm').addEventListener('submit',function(e){
     email:document.getElementById('ag-email').value,
     tipo_de_clase:document.getElementById('ag-tipo').value,
     disponibilidad:document.getElementById('ag-fecha').value,
-    mensaje:document.getElementById('ag-mensaje').value
+    mensaje:document.getElementById('ag-mensaje').value,
+    politica_privacidad_aceptada:'Sí · '+new Date().toISOString()
   };
   fetch('https://api.web3forms.com/submit',{
     method:'POST',
