@@ -371,7 +371,7 @@ footer p{font-size:.7rem;color:rgba(250,247,242,.3);letter-spacing:.05em}
     <div class="metodo-pillars">
          <div class="pillar" role="link" tabindex="0" onclick="location.href='metodo.html#geometria'" onkeydown="if(event.key==='Enter'){location.href='metodo.html#geometria'}">
         <span class="pillar-icon">⬡</span>
-        <h4><span data-lang="es">Geometría incarnada</span><span data-lang="fr" class="il">Géométrie incarnée</span></h4>
+        <h4><span data-lang="es">Geometría transitada</span><span data-lang="fr" class="il">Géométrie traversée</span></h4>
         <p data-lang="es">Poliedros, espirales y círculos vividos y sentidos por el cuerpo en movimiento.</p>
         <p data-lang="fr">Polyèdres, spirales et cercles vécus et ressentis par le corps en mouvement.</p>
       </div>
